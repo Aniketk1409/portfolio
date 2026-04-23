@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio page</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<script>
+    const toggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    toggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+</script>
+<body>
+    <nav>
+    <div class="nav-container">
+    <div class="logo">Aniket</div>
+
+    <div class="menu-toggle" id="menu-toggle">
+            &#9776;
+    </div>
+
+    <div class="nav-links" id="nav-links">
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+    </div>
+    </div>
+    </nav>
+    <header>
+    <img src="myphoto.jpeg.jpg"alt="my photo"height="100px"width="100px">
+    <h1>Aniket Bharat Kaware</h1>
+    <p>I love to learn:)</p>
+    <hr>
+    </header>
+    <section id="education">
+    <h2>Education</h2>
+    <ul>
+        <li><b>10 th class(MH Board):-</b> 90.20%</li>
+        <li><b>12 th class(MH Board):-</b> 66.17%</li>
+        <li><b>Bachelor of Technolgy (CSE):-</b>8.5CGPA</li>
+    </ul>
+    <hr>
+    </section>
+    <br>
+    <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Html, Css, Javascript </li>
+        <li>C, Python</li>
+    </ul>
+    <hr>
+    <section id="projects">
+    <h2>Project</h2>
+
+    <div class="project-card">
+    <h3>Portfolio Website</h3>
+    <p>A personal portfolio website built using HTML and CSS.</p>
+    <p><b>Tech:</b> HTML, CSS</p>
+    </div>
+
+    <hr>
+    </section>
+    </section>
+    <br>
+    <section id="hobbies">
+    <H2>Hobbies</H2>
+    <ul>
+        <li>Swimming</li>
+        <li>Reading Books</li>
+        <li>Learning new things</li>
+    </ul>
+    <hr>
+    </section>
+    <br>
+    <footer id="contact">
+    <h2 style="color:aqua">Contact Me</h2>
+    <ul>
+        <b>Email:-</b>aniketkaware07@gmail.com
+        <br>
+        <a href="https://www.linkedin.com/in/aniket-kaware-02b6063a5/"target="_main">
+        <img src="https://img.icons8.com/?size=100&id=xuvGCOXi8Wyg&format=png&color=000000"alt="linkedin"width=30/></a>
+        <a href="https://www.instagram.com/aniketk_1409/"target="_main">
+        <img src="https://img.icons8.com/?size=100&id=BrU2BBoRXiWq&format=png&color=000000"alt="instagram"width=30>
+        </a>
+
+
+    </ul>
+    
+    <h3>made with &hearts; by Aniket</h3>
+    </footer>
+    <hr>
+    
+</body>
+</html>

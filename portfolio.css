@@ -1,0 +1,194 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #3a1c71, #d76d77, #ffaf7b);
+    color: white;
+    text-align: center;
+}
+
+/* SMOOTH SCROLL */
+html {
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR CONTAINER */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* NAV LINKS (DESKTOP) */
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HAMBURGER ICON */
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+
+/* HEADER */
+header {
+    padding: 30px;
+}
+
+header img {
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 15px white;
+}
+
+/* SECTION STYLE */
+section {
+    margin: 40px auto;
+    width: 80%;
+    max-width: 800px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* HEADINGS */
+h2 {
+    color: #00e6e6;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #ffe4c4;
+}
+
+p {
+    color: #fffacd;
+}
+
+/* LIST */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 5px;
+}
+
+/* PROJECT CARDS */
+.project-card {
+    background: rgba(0, 0, 0, 0.4);
+    margin: 20px auto;
+    padding: 20px;
+    width: 70%;
+    border-radius: 12px;
+    transition: 0.4s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+.project-card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+/* IMAGES */
+img {
+    transition: 0.5s;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+    padding: 20px;
+}
+
+footer img {
+    margin: 10px;
+}
+
+
+/* =========================
+   MOBILE VIEW
+   ========================= */
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background-color: rgba(0,0,0,0.9);
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .nav-links a {
+        margin: 10px 0;
+        display: block;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+    /* HEADER */
+    header img {
+        width: 80px;
+        height: 80px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    /* SECTIONS */
+    section {
+        width: 90%;
+        padding: 15px;
+    }
+
+    /* PROJECT CARDS */
+    .project-card {
+        width: 95%;
+        padding: 15px;
+    }
+
+    /* TEXT */
+    h2 {
+        font-size: 20px;
+    }
+
+    p, li {
+        font-size: 14px;
+    }
+
+    /* FOOTER ICONS */
+    footer img {
+        width: 25px;
+    }
